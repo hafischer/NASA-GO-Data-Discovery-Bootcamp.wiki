@@ -4,4 +4,6 @@ Our goal is to better understand how to make citizen science data more useful fo
  
 Download the Globe Observer App. from the App Store 
 
+Interested in getting more information, fill out our 
+
 Prior to attending a boot camp please fill out this [survey ](http://oregonstate.qualtrics.com/jfe/form/SV_01kDlXpVTfVKtw1)
