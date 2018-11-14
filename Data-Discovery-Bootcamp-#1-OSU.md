@@ -7,8 +7,8 @@ Before attending the bootcamp please fill out this [Survey ](http://oregonstate.
 
 Breakfast will be served! 
 
-Agenda
+**Agenda**
 
 Check out the Boot Camp [slides](https://docs.google.com/presentation/d/1tUeTNbGDHO5V-NEvjDt_KRG-7KOi3vkA1gdrVxKzuk4/edit?usp=sharing)
 
-Other Resources 
+**Other Resources** 
