@@ -8,5 +8,6 @@ Breakfast will be served!
 
 Agenda
 
-Link to presentation and data 
+Check out the Boot Camp [slides](https://docs.google.com/presentation/d/1tUeTNbGDHO5V-NEvjDt_KRG-7KOi3vkA1gdrVxKzuk4/edit?usp=sharing)
 
+Other Resources 
