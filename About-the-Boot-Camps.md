@@ -4,7 +4,7 @@ We are hosting a number of Data Discovery Bootcamps across North America to bett
 
 We are focusing on using the protocols in the NASA GLOBE Observer mobile application. These include Cloud observations, Mosquito Habitat Mapper, and Land Cover Observations. 
  
-** Download the Globe Observer App. from iTunes or Google Play **
+**Download the Globe Observer App. from iTunes or Google Play**
 
 **Interested in getting more information, fill out our [early adopter form ](http://oregonstate.qualtrics.com/jfe/form/SV_0GKQr0K0qMVw2zz)**
 
