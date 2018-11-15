@@ -8,4 +8,6 @@ We are focusing on using the protocols in the NASA GLOBE Observer mobile applica
 
 **Interested in getting more information, fill out our [early adopter form ](http://oregonstate.qualtrics.com/jfe/form/SV_0GKQr0K0qMVw2zz)**
 
+**Interested in connecting with other researchers and scientists using NASA GLOBE Observer data? Join the [Go Sci Listserv](https://lists.nasa.gov/mailman/listinfo/go-sci) 
+
 **Prior to attending a boot camp please fill out this [survey ](http://oregonstate.qualtrics.com/jfe/form/SV_01kDlXpVTfVKtw1)**
