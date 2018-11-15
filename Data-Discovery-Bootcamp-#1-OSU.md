@@ -7,8 +7,8 @@ Before attending the bootcamp please fill out this [Survey ](http://oregonstate.
 
 Breakfast will be served! 
 
-**Agenda**
-  9:30 am Introductions and background 
+**Agenda**  
+9:30 am Introductions and background 
 9:45 Citizen Science Data possibilities 
 10:00 NASA GO Land cover app
 
